@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "fynn_minecraft_mod_1",
+	"version": "${version}",
+	"name": "Fynn Minecraft Mod 1",
+	"description": "A custom Fabric mod for Fynn.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/fynn_minecraft_mod_1/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.FynnMod"
+		],
+		"client": [
+			"com.example.FynnModClient"
+		]
+	},
+	"mixins": [
+		"modid.mixins.json",
+		{
+			"config": "modid.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

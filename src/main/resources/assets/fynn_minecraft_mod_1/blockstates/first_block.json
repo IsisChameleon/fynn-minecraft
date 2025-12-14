@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": {
+            "model": "fynn_minecraft_mod_1:block/first_block"
+        }
+    }
+}
